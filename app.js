@@ -54,7 +54,7 @@ function guide(){
 <g id="jiuMitt" stroke="#081526" stroke-width="8" stroke-linejoin="round" fill="#fff1df"><path d="M-25 36Q-53 20-42-16Q-31-50 1-43Q24-41 30-17C61-6 39 23 24 11Q20 44-25 36Z"/></g>
 <g id="jiuArm" stroke="#091629" stroke-width="9"><path d="M166 400Q87 423 71 316L9 339Q24 504 159 481Z" fill="#104675"/><use href="#jiuMitt" transform="translate(42 310) rotate(-8) scale(1.2)"/></g>
 </defs>
-<image class="jiuFigure" x="58" y="77" width="582" height="640" href="assets/xiaojiu-full.webp"/>
+<image class="jiuFigure" x="58" y="77" width="582" height="640" href="assets/xiaojiu-full.svg"/>
 <g fill="none" stroke="#091629" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
 <g class="jiuHappy"><path fill="#0d4070" stroke="none" d="M246 249H450V340H246Z"/><path d="M263 302Q288 243 319 301M379 302Q406 243 434 301" stroke-width="16"/></g>
 <g class="jiuLift"><use href="#jiuArm"/><use href="#jiuArm" transform="translate(698 0) scale(-1 1)"/></g>
@@ -273,7 +273,7 @@ async function art909(letter){
  const blue='#103857',red='#b04732',cream='#fffaf0',s=seen909(),count=stampCount()
  const date=new Date().toLocaleDateString('zh-CN').replaceAll('/','.')
  const c=document.createElement('canvas'),g=c.getContext('2d')
- const img=new Image();img.src='assets/xiaojiu-full.webp'
+ const img=new Image();img.src='assets/xiaojiu-full.svg'
  await Promise.all([img.decode(),document.fonts.ready])
  const lines=[];g.font='400 35px Harmony, sans-serif'
  if(letter)for(const para of letter.message.replace(/\n{3,}/g,'\n\n').split('\n')){let l='';for(const ch of para){if(g.measureText(l+ch).width>1060){lines.push(l);l=''}l+=ch}lines.push(l)}
